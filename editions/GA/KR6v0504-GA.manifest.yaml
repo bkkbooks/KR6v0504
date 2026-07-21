@@ -19,7 +19,7 @@ metadata:
     short: GA
 assets:
   parts:
-  - {seq: 0, filename: KR6v0504_000-GA.yaml, hash: 'sha256:49d6acbb028c0e4f67deafac0fe17c2d3ee7f84711e025711c73cbb924f00352'}
+  - {seq: 0, filename: KR6v0504_000-GA.yaml, hash: 'sha256:e635d41220b012b6345f113ebeb87ee84fc52f0f9a0cdc2df1cfb69c7bf37fe5'}
   - {seq: 1, filename: KR6v0504_001-GA.yaml, hash: 'sha256:eb451294efd2f75594f9fa6f9a75f87044ff60679812596923efa676c29df553'}
   - {seq: 2, filename: KR6v0504_002-GA.yaml, hash: 'sha256:b65e841dadbdd7e8fdae08670eac4fb1a6341f73b76ed20eac41fffaf26fd44a'}
   - {seq: 3, filename: KR6v0504_003-GA.yaml, hash: 'sha256:f6e658de1a6ff77fbf3c5b653d84ab4969f3c5bcd382e255a21c72b0a3488692'}
@@ -27,7 +27,7 @@ assets:
   - {seq: 5, filename: KR6v0504_005-GA.yaml, hash: 'sha256:377c9c98b127d1f4e9c025dd3694ea42294abcbfccb585a7534d65ba7921a186'}
   - {seq: 6, filename: KR6v0504_006-GA.yaml, hash: 'sha256:75438ace8974e28634855491efd9fc23678fa7a72d49dfddfb04268f0b27759e'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0504_000-GA.markers.yaml, hash: 'sha256:e7027364022d5372d1eb034d462fa575e8e105037b446ccbd98bc2d01146b409'}
+  - {seq: 0, role: markers, filename: assets/KR6v0504_000-GA.markers.yaml, hash: 'sha256:f518f78c062a562ffbaa97a9b575ec6ad67468727a86d026d60a31f17d5cde59'}
   - {seq: 1, role: markers, filename: assets/KR6v0504_001-GA.markers.yaml, hash: 'sha256:2f32e088e3e9044f9504938ee133c266f7cc455ea8a939171744aa31be2d67ce'}
   - {seq: 2, role: markers, filename: assets/KR6v0504_002-GA.markers.yaml, hash: 'sha256:bb9906fcae8c13ef7dcbc514f839566507c5bf94a8341fdf505f242db48d416a'}
   - {seq: 3, role: markers, filename: assets/KR6v0504_003-GA.markers.yaml, hash: 'sha256:3435ff88567907d5d06e80177fb2cc5f8593a5bbd5aea82d2b45f5110c065a39'}
@@ -39,7 +39,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0504_GA_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 版本說明
@@ -49,7 +49,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0504_GA_000-mulu-2
     span:
-    - front
+    - body
     - 550
     - 550
   label: 序
@@ -59,7 +59,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0504_GA_000-mulu-3
     span:
-    - front
+    - body
     - 550
     - 550
   label: 重修普陀志叙
@@ -69,7 +69,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0504_GA_000-mulu-4
     span:
-    - front
+    - body
     - 801
     - 801
   label: 補陀山志序
@@ -79,7 +79,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0504_GA_000-mulu-5
     span:
-    - front
+    - body
     - 1219
     - 1219
   label: 重鋟補陀志序
@@ -89,7 +89,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0504_GA_000-mulu-6
     span:
-    - front
+    - body
     - 1814
     - 1814
   label: 目錄
@@ -6925,4 +6925,4 @@ table_of_contents:
   label: 妙用禪師西竺庵重題賦贈
   type: mulu
   level: 1
-hash: sha256:f457aca31a35c39e065dca007b6013f8a327386fa5e2f151a953b2c66c3e6afd
+hash: sha256:7038658c60d263b4c950b3e14878c02548c51b14474ef2bfcf8c05c95a99e5d9
